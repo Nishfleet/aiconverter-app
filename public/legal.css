@@ -710,7 +710,7 @@ h1 {
 }
 
 .mini-grid span {
-  color: var(--muted);
+  color: #4f5649;
   font-size: 13px;
   font-weight: 700;
 }
