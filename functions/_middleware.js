@@ -275,7 +275,7 @@ AI Converter does not connect to Wave, does not provide a direct bank feed, does
 3. Unlock the full CSV if the preview is usable.
 4. Review, clean, and map the CSV before import.
 
-## Best fit
+## Who it suits
 
 Clear statement rows are the best fit. Very low-quality scans, locked PDFs, unusual layouts, and corrupted files may fail.
 `;
@@ -321,7 +321,7 @@ No card login is requested. There is no direct feed, categorization promise, rec
 3. Unlock the full CSV if the preview is usable.
 4. Check signs, duplicate rows, fees, credits, dates, and descriptions before use.
 
-## Best fit
+## Who it suits
 
 Clear transaction tables are the best fit. Rewards pages, summaries, promotional sections, unusual layouts, scans, locked files, and corrupted PDFs may require cleanup or fail.
 `;
