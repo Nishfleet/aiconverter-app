@@ -88,7 +88,7 @@ Worktree cwd when invoked. Command (exact flagged form; one invocation; no retry
 ```
 D=$(date -u +%F)
 /home/nish/.local/bin/venue-claim claim toolify.ai aiconverter-app \
-  --account nishant345+toolify@gmail.com \
+  --account "the owner's mailbox" \
   --policy-date "$D" \
   --policy-url https://www.toolify.ai/fulfillment-policy \
   --copy "AI Converter turns bank statement PDFs into spreadsheet-ready CSV in your browser. Review sample rows free, then unlock the full extraction only when the preview looks right. OCR fallback handles scanned statements; low confidence fails closed with no charge. No bank logins and no human review queue; source files are deleted after 24 hours." \

@@ -475,9 +475,8 @@ copy-paste ready:
   manual or automated means" and any "processes that run or are activated while
   you are not logged into the Services". Venue policy ledger marks
   `producthunt.com` as `automation_disposition: prohibited`; `venue-claim claim`
-  exits 4 (policy block). An account already exists for the fleet
-  (`nishant345+producthunt@gmail.com`, plus-address) but submission is a human
-  account action.
+  exits 4 (policy block). An account already exists for the fleet (the owner's
+  mailbox, plus-address) but submission is a human account action.
 - Live evidence (2026-08-09): Product Hunt search `q=aiconverter` returns no
   aiconverter.app result (unrelated tools only: Coval, Wingman City Guide, Sibyl
   AI, ...). Exact-category competitors are listed (receipt-ai, ledgerbox), so the
@@ -1808,7 +1807,7 @@ copy-paste ready:
   exit 0                      # no duplicate record — policy is NOT checked by `check`
 
   $ venue-claim claim toolify.ai aiconverter-app \
-      --account nishant345+toolify@gmail.com --policy-date 2026-08-20 \
+      --account "the owner's mailbox" --policy-date 2026-08-20 \
       --policy-url https://www.toolify.ai/fulfillment-policy \
       --copy "..." --evidence-path .lane/reports/lane1-toolify-listing-20260820.md \
       --removal-route "email Toolify support to request delisting" \

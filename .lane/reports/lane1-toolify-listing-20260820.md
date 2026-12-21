@@ -28,7 +28,7 @@ policy disposition for toolify.ai: unknown (not reviewed)
 exit 0
 
 $ venue-claim claim toolify.ai aiconverter-app \
-    --account nishant345+toolify@gmail.com \
+    --account "the owner's mailbox" \
     --policy-date 2026-08-20 \
     --policy-url https://www.toolify.ai/fulfillment-policy \
     --copy "AI Converter turns bank statement PDFs into spreadsheet-ready CSV in your browser." \
