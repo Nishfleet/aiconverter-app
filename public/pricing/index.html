@@ -77,6 +77,23 @@
         gap: 16px;
         margin: 28px 0 8px;
       }
+      .plan-table {
+        width: 100%;
+        margin-top: 24px;
+        border-collapse: collapse;
+        font-size: 15px;
+      }
+      .plan-table caption {
+        text-align: left;
+        font-weight: 700;
+        padding-bottom: 8px;
+      }
+      .plan-table th,
+      .plan-table td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+      }
       .pricing-shell .plan-card {
         border: 1px solid rgba(18, 18, 15, 0.14);
         border-radius: 12px;
@@ -172,6 +189,17 @@
           <a class="primary-button" href="/#start">Start a free preview</a>
           <a class="secondary-button" href="/formats/">See all conversion routes</a>
         </div>
+        <table class="plan-table">
+          <caption>Compare page packs</caption>
+          <thead>
+            <tr><th scope="col">Pack</th><th scope="col">Price</th><th scope="col">Pages or images</th><th scope="col">Price per page</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Starter</th><td>₹399</td><td>25</td><td>₹15.96</td></tr>
+            <tr><th scope="row">Standard</th><td>₹799</td><td>100</td><td>₹7.99</td></tr>
+            <tr><th scope="row">Bulk</th><td>₹1,399</td><td>500</td><td>₹2.80</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section class="policy-grid">

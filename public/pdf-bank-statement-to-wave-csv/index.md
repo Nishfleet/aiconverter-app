@@ -16,6 +16,6 @@ AI Converter does not connect to Wave, does not provide a direct bank feed, does
 3. Unlock the full CSV if the preview is usable.
 4. Review, clean, and map the CSV before import.
 
-## Best fit
+## Who it suits
 
 Clear statement rows are the best fit. Very low-quality scans, locked PDFs, unusual layouts, and corrupted files may fail.

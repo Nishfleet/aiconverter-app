@@ -17,7 +17,7 @@ homepage ticker.
 1. `GET /formats/` → expect 200. The pre-rendered HTML must contain:
    - `<title>Formats - AI Converter conversion options</title>`.
    - `<link rel="canonical" href="https://aiconverter.app/formats/" />`.
-   - `<h1>Every route the live app is allowed to offer.</h1>`.
+   - `<h1>Conversion formats the live app offers.</h1>`.
    - The four top-level `<h2>` section headings exactly:
      - `Bank statement exports`
      - `Receipts, invoices, screenshots`
@@ -28,7 +28,7 @@ homepage ticker.
 
 ```bash
 curl -fsS http://127.0.0.1:4180/formats/ -o /tmp/verify-aiconverter/formats.html
-grep -F 'Every route the live app is allowed to offer.' /tmp/verify-aiconverter/formats.html
+grep -F 'Conversion formats the live app offers.' /tmp/verify-aiconverter/formats.html
 grep -F 'Bank statement exports' /tmp/verify-aiconverter/formats.html
 grep -F 'Receipts, invoices, screenshots' /tmp/verify-aiconverter/formats.html
 grep -F 'Markdown and common document swaps' /tmp/verify-aiconverter/formats.html
